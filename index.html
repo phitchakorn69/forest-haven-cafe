@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Forest Haven Cafe - คาเฟ่กลางป่าท่ามกลางธรรมชาติ บรรยากาศเงียบสงบ กาแฟคุณภาพสูง เบเกอรี่สดใหม่ ทุกวัน">
+  <meta name="theme-color" content="#1b3a2f">
+  <title>Forest Haven Cafe | หลบหนีความวุ่นวาย มาพักผ่อนกับกาแฟท่ามกลางธรรมชาติ</title>
+  
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="preconnect" href="https://unpkg.com">
+  
+  <!-- Google Fonts -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Prompt:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Prompt:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  
+  <!-- Lucide Icons -->
+  <link rel="preload" as="style" href="https://unpkg.com/lucide@latest/font/lucide.css">
+  <link rel="stylesheet" href="https://unpkg.com/lucide@latest/font/lucide.css" media="print" onload="this.media='all'">
+  
+  <!-- Swiper CSS -->
+  <link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" media="print" onload="this.media='all'">
+  
+  <!-- AOS CSS -->
+  <link rel="preload" as="style" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" media="print" onload="this.media='all'">
+  
+  <!-- Project CSS -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animation.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+  
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Forest Haven Cafe",
+    "description": "คาเฟ่กลางป่าท่ามกลางธรรมชาติ บรรยากาศเงียบสงบ กาแฟคุณภาพสูง",
+    "url": "https://foresthaven.example.com",
+    "telephone": "+66-2-123-4567",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 ถนนสุขุมวิท ซอย 45",
+      "addressLocality": "กรุงเทพมหานคร",
+      "postalCode": "10110",
+      "addressCountry": "TH"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 13.7563, "longitude": 100.5018 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "20:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday","Sunday"], "opens": "09:00", "closes": "21:00" }
+    ],
+    "menu": "https://foresthaven.example.com/menu.html",
+    "priceRange": "$$",
+    "servesCuisine": "Coffee, Bakery, Brunch",
+    "paymentAccepted": "Cash, Credit Card, PromptPay",
+    "currenciesAccepted": "THB"
+  }
+  </script>
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen" role="status" aria-label="กำลังโหลด Forest Haven Cafe">
+    <div class="loading-logo">
+      <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="45" stroke="currentColor" stroke-width="2" stroke-dasharray="283" stroke-dashoffset="0" style="color: var(--color-accent-gold); animation: logoRotate 20s linear infinite;">
+          <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="20s" repeatCount="indefinite"/>
+        </circle>
+        <path d="M50 20 L50 40 M35 55 L50 70 L65 55" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--color-accent-gold);"/>
+        <circle cx="35" cy="35" r="3" fill="currentColor" style="color: var(--color-accent-gold);"/>
+        <circle cx="65" cy="35" r="3" fill="currentColor" style="color: var(--color-accent-gold);"/>
+      </svg>
+    </div>
+    <p class="loading-text">Forest Haven Cafe</p>
+    <div class="loading-progress"><div class="loading-bar"></div></div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" aria-label="กลับด้านบน" title="กลับด้านบน">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <!-- Header / Navbar -->
+  <header class="header" role="banner">
+    <nav class="navbar container" aria-label="นำทางหลัก">
+      <a href="index.html" class="logo" aria-label="Forest Haven Cafe - หน้าแรก">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M20 10 L20 22 M12 28 L20 35 L28 28" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="13" cy="14" r="2" fill="currentColor"/>
+            <circle cx="27" cy="14" r="2" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="logo-text">Forest Haven</span>
+      </a>
+      
+      <ul class="nav-menu" role="menubar">
+        <li role="none"><a href="index.html" class="nav-link active" role="menuitem" aria-current="page">หน้าแรก</a></li>
+        <li role="none"><a href="menu.html" class="nav-link" role="menuitem">เมนู</a></li>
+        <li role="none"><a href="about.html" class="nav-link" role="menuitem">เกี่ยวกับเรา</a></li>
+        <li role="none"><a href="news.html" class="nav-link" role="menuitem">ข่าวสาร</a></li>
+        <li role="none"><a href="contact.html" class="nav-link" role="menuitem">ติดต่อเรา</a></li>
+      </ul>
+      
+      <div class="nav-actions">
+        <a href="menu.html#reserve" class="btn btn-primary btn-sm magnetic" data-text="จองโต๊ะ">จองโต๊ะ</a>
+        <button class="mobile-menu-btn" aria-label="เมนูนำทาง" aria-expanded="false" aria-controls="nav-drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    
+    <!-- Mobile Drawer -->
+    <div class="nav-drawer" id="nav-drawer" role="dialog" aria-label="เมนูนำทางมือถือ" aria-hidden="true">
+      <ul class="nav-menu" role="menubar">
+        <li role="none"><a href="index.html" class="nav-link" role="menuitem">หน้าแรก</a></li>
+        <li role="none"><a href="menu.html" class="nav-link" role="menuitem">เมนู</a></li>
+        <li role="none"><a href="about.html" class="nav-link" role="menuitem">เกี่ยวกับเรา</a></li>
+        <li role="none"><a href="news.html" class="nav-link" role="menuitem">ข่าวสาร</a></li>
+        <li role="none"><a href="contact.html" class="nav-link" role="menuitem">ติดต่อเรา</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="menu.html#reserve" class="btn btn-primary btn-lg">จองโต๊ะ</a>
+        <a href="contact.html" class="btn btn-secondary btn-lg">ติดต่อเรา</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <!-- Video Background - Replace with actual video -->
+        <video autoplay muted loop playsinline poster="assets/images/hero-poster.jpg" aria-hidden="true">
+          <source src="assets/videos/forest-hero.mp4" type="video/mp4">
+        </video>
+        <!-- Fallback Image -->
+        <img src="assets/images/hero-fallback.jpg" alt="" loading="eager" fetchpriority="high">
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-fog" aria-hidden="true"></div>
+      <div class="hero-light-rays" aria-hidden="true"></div>
+      <div class="hero-leaves" aria-hidden="true">
+        <img src="assets/icons/leaf-1.svg" class="hero-leaf" style="top: 15%; left: 8%; width: 80px; animation-delay: 0s;">
+        <img src="assets/icons/leaf-2.svg" class="hero-leaf" style="top: 60%; right: 5%; width: 60px; animation-delay: -3s;">
+        <img src="assets/icons/leaf-3.svg" class="hero-leaf" style="bottom: 20%; left: 12%; width: 100px; animation-delay: -6s;">
+        <img src="assets/icons/leaf-1.svg" class="hero-leaf" style="top: 30%; right: 20%; width: 50px; animation-delay: -9s;">
+        <img src="assets/icons/leaf-2.svg" class="hero-leaf" style="bottom: 10%; right: 15%; width: 70px; animation-delay: -12s;">
+      </div>
+      
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i data-lucide="leaf" aria-hidden="true"></i>
+          <span>Grand Opening 15 มกราคม 2568</span>
+        </div>
+        <h1 id="hero-title" class="hero-title">
+          หลบหนีความวุ่นวาย...<br>
+          <em>มาพักผ่อนกับกาแฟ</em><br>
+          ท่ามกลางธรรมชาติ
+        </h1>
+        <p class="hero-desc">Forest Haven Cafe เชิญคุณเข้าสู่สวรรค์เล็กๆ ที่ซ่อนอยู่ในกอดของป่าเขา ลิ้มกาแฟคุณภาพสูง หายใจอากาศบริสุทธิ์ และค้นพบความสงบที่หายไปจากเมืองใหญ่</p>
+        <div class="hero-cta">
+          <a href="menu.html" class="btn btn-primary btn-lg magnetic"><span>ดูเมนูทั้งหมด</span><i data-lucide="arrow-right" aria-hidden="true"></i></a>
+          <a href="contact.html#reserve" class="btn btn-secondary btn-lg magnetic"><span>จองโต๊ะ</span><i data-lucide="calendar" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      
+      <div class="hero-scroll" aria-hidden="true">
+        <span>เลื่อนเพื่อสำรวจ</span>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+      </div>
+    </section>
+
+    <!-- Featured Menu Section -->
+    <section class="section featured-menu" aria-labelledby="featured-menu-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">เมนูแนะนำ</span>
+          <h2 id="featured-menu-title" class="section-title">เมนูยอดนิยมที่ไม่ควรพลาด</h2>
+          <p class="section-desc">วัตถุดิบคัดสรรมากลางธรรมชาติ ปรุงด้วยใจและความเชี่ยวชาญ ทุกเมนูเล่าเรื่องราวของป่าและภูเขา</p>
+        </header>
+        
+        <div class="menu-tabs" role="tablist" aria-label="หมวดหมู่เมนู">
+          <button class="tab-btn active magnetic" role="tab" aria-selected="true" data-tab="all">ทั้งหมด</button>
+          <button class="tab-btn magnetic" role="tab" aria-selected="false" data-tab="coffee">กาแฟ</button>
+          <button class="tab-btn magnetic" role="tab" aria-selected="false" data-tab="bakery">เบเกอรี่</button>
+          <button class="tab-btn magnetic" role="tab" aria-selected="false" data-tab="dessert">ของหวาน</button>
+          <button class="tab-btn magnetic" role="tab" aria-selected="false" data-tab="drink">เครื่องดื่มอื่นๆ</button>
+        </div>
+        
+        <div class="menu-grid" role="list" id="featured-menu-grid">
+          <!-- Cards injected by JS or static for SEO -->
+          <article class="card menu-card reveal" data-category="coffee" data-name="Forest Signature Blend" data-desc="กาแฟเซรินเบอร์ของบ้าน ผสมผสานเมล็ดอาราบิก้าจากภูมิภาคสูง" data-tags="กาแฟ, เซรินเบอร์, ยอดนิยม" data-price="140" data-bestseller="true" data-new="false" data-index="0" role="listitem">
+            <div class="card-media img-reveal"><img src="assets/images/menu/coffee-signature.jpg" alt="Forest Signature Blend - กาแฟเซรินเบอร์ของบ้าน" loading="lazy"></div>
+            <div class="card-content">
+              <div class="flex gap-2 flex-wrap">
+                <span class="badge badge-bestseller">Best Seller</span>
+                <span class="card-tag">กาแฟ</span>
+              </div>
+              <h3 class="card-title">Forest Signature Blend</h3>
+              <p class="card-desc">กาแฟเซรินเบอร์ของบ้าน ผสมผสานเมล็ดอาราบิก้าจากภูมิภาคสูง เน้อนุ่ม หอมหวาน tự nhiên ท้ายลิ้นยาว</p>
+            </div>
+            <div class="card-footer">
+              <span class="card-price">฿140</span>
+              <button class="btn btn-ghost btn-sm magnetic">เพิ่มในคำสั่งซื้อ</button>
+            </div>
+          </article>
+          
+          <article class="card menu-card reveal" data-category="bakery" data-name="Mountain Croissant" data-desc="ครัวซองเนยสด ทอดทองคำ นอกกรอบในนุ่ม หอมเนยเข้มข้น" data-tags="เบเกอรี่, ครัวซอง, เนย" data-price="110" data-bestseller="true" data-new="false" data-index="1" role="listitem">
+            <div class="card-media img-reveal"><img src="assets/images/menu/croissant.jpg" alt="Mountain Croissant - ครัวซองเนยภูเขา" loading="lazy"></div>
+            <div class="card-content">
+              <div class="flex gap-2 flex-wrap">
+                <span class="badge badge-bestseller">Best Seller</span>
+                <span class="card-tag">เบเกอรี่</span>
+              </div>
+              <h3 class="card-title">Mountain Croissant</h3>
+              <p class="card-desc">ครัวซองเนยสด ทอดทองคำ นอกกรอบในนุ่ม หอมเนยเข้มข้น ทานคู่กับแยมผลไม้สด</p>
+            </div>
+            <div class="card-footer">
+              <span class="card-price">฿110</span>
+              <button class="btn btn-ghost btn-sm magnetic">เพิ่มในคำสั่งซื้อ</button>
+            </div>
+          </article>
+          
+          <article class="card menu-card reveal" data-category="dessert" data-name="Forest Berry Cheesecake" data-desc="ชีสเค้กเนยครีม รสชาติ濃郁 ปิดท้ายด้วยเบอร์รี่ป่าสด" data-tags="ของหวาน, ชีสเค้ก, เบอร์รี่" data-price="180" data-bestseller="false" data-new="true" data-index="2" role="listitem">
+            <div class="card-media img-reveal"><img src="assets/images/menu/cheesecake.jpg" alt="Forest Berry Cheesecake - ชีสเค้กเบอร์รี่ป่า" loading="lazy"></div>
+            <div class="card-content">
+              <div class="flex gap-2 flex-wrap">
+                <span class="badge badge-new">New</span>
+                <span class="card-tag">ของหวาน</span>
+              </div>
+              <h3 class="card-title">Forest Berry Cheesecake</h3>
+              <p class="card-desc">ชีสเค้กเนยครีม รสชาติกลมกล่อม ปิดท้ายด้วยเบอร์รี่ป่าสดเปรี้ยวหวาน เย็นชื่นใจ</p>
+            </div>
+            <div class="card-footer">
+              <span class="card-price">฿180</span>
+              <button class="btn btn-ghost btn-sm magnetic">เพิ่มในคำสั่งซื้อ</button>
+            </div>
+          </article>
+          
+          <article class="card menu-card reveal" data-category="drink" data-name="Misty Matcha Latte" data-desc="มัทฉะอุจิคุณภาพสูง ผสมนมสดอ่อน หอมกรassy หวานพอดี" data-tags="มัทฉะ, ลาเต้, นมสด" data-price="130" data-bestseller="false" data-new="false" data-index="3" role="listitem">
+            <div class="card-media img-reveal"><img src="assets/images/menu/matcha.jpg" alt="Misty Matcha Latte - มัทฉะล่าฟอง" loading="lazy"></div>
+            <div class="card-content">
+              <div class="flex gap-2 flex-wrap">
+                <span class="card-tag">เครื่องดื่ม</span>
+              </div>
+              <h3 class="card-title">Misty Matcha Latte</h3>
+              <p class="card-desc">มัทฉะอุจิคุณภาพสูง ผสมนมสดอ่อน หอมกรassy หวานพอดี ทานได้ทั้งร้อนและเย็น</p>
+            </div>
+            <div class="card-footer">
+              <span class="card-price">฿130</span>
+              <button class="btn btn-ghost btn-sm magnetic">เพิ่มในคำสั่งซื้อ</button>
+            </div>
+          </article>
+          
+          <article class="card menu-card reveal" data-category="coffee" data-name="Cold Brew Cascade" data-desc="คอลด์บรูหมักนาน 18 ชั่วโมง รสชัดเจน กรดต่ำ เนื้อสลิ่ม" data-tags="กาแฟ, คอลด์บรู, เย็น" data-price="120" data-bestseller="false" data-new="true" data-index="4" role="listitem">
+            <div class="card-media img-reveal"><img src="assets/images/menu/coldbrew.jpg" alt="Cold Brew Cascade - คอลด์บรูน้ำตก" loading="lazy"></div>
+            <div class="card-content">
+              <div class="flex gap-2 flex-wrap">
+                <span class="badge badge-new">New</span>
+                <span class="card-tag card-tag--green">Seasonal</span>
+                <span class="card-tag">กาแฟ</span>
+              </div>
+              <h3 class="card-title">Cold Brew Cascade</h3>
+              <p class="card-desc">คอลด์บรูหมักนาน 18 ชั่วโมง รสชัดเจน กรดต่ำ เนื้อสลิ่ม เสิร์ฟกับน้ำแข็งใส</p>
+            </div>
+            <div class="card-footer">
+              <span class="card-price">฿120</span>
+              <button class="btn btn-ghost btn-sm magnetic">เพิ่มในคำสั่งซื้อ</button>
+            </div>
+          </article>
+          
+          <article class="card menu-card reveal" data-category="bakery" data-name="Cinnamon Swirl Bun" data-desc="ขนมปังม้วนอบอบ อบหอมกระวาน น้ำตาลทรายแดง นุ่มฟู" data-tags="เบเกอรี่, ขนมปัง, กระวาน" data-price="95" data-bestseller="false" data-new="false" data-index="5" role="listitem">
+            <div class="card-media img-reveal"><img src="assets/images/menu/cinnamon.jpg" alt="Cinnamon Swirl Bun - ขนมปังม้วนกระวาน" loading="lazy"></div>
+            <div class="card-content">
+              <div class="flex gap-2 flex-wrap">
+                <span class="card-tag">เบเกอรี่</span>
+              </div>
+              <h3 class="card-title">Cinnamon Swirl Bun</h3>
+              <p class="card-desc">ขนมปังม้วนอบอบ อบหอมกระวาน น้ำตาลทรายแดง นุ่มฟู ทานคู่กับกาแฟร้อน</p>
+            </div>
+            <div class="card-footer">
+              <span class="card-price">฿95</span>
+              <button class="btn btn-ghost btn-sm magnetic">เพิ่มในคำสั่งซื้อ</button>
+            </div>
+          </article>
+        </div>
+        
+        <div class="text-center reveal" style="margin-top: var(--space-10);">
+          <a href="menu.html" class="btn btn-secondary btn-lg magnetic"><span>ดูเมนูทั้งหมด</span><i data-lucide="menu" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">รีวิวลูกค้า</span>
+          <h2 id="reviews-title" class="section-title">เสียงจากผู้ที่เคยมาพักผ่อน</h2>
+          <p class="section-desc">เรื่องราวความสุขจากแขกทุกท่านที่เคยหลบหนีเข้ามาที่ Forest Haven</p>
+        </header>
+        
+        <div class="reviews-swiper swiper" data-swiper-options='{"slidesPerView": 3, "spaceBetween": 24, "loop": true, "autoplay": {"delay": 5000}, "breakpoints": {"0": {"slidesPerView": 1}, "768": {"slidesPerView": 2}, "1024": {"slidesPerView": 3}}}'>
+          <div class="swiper-wrapper">
+            <article class="review-card swiper-slide reveal">
+              <div class="review-stars" aria-label="5 ดาวจาก 5">
+                <i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i>
+              </div>
+              <p class="review-text">"บรรยากาศสวยมาก ความเงียบสงบของป่าทำให้ผ่อนคลายจริงๆ กาแฟอร่อยมาก โดยเฉพาะ Signature Blend หอม濃郁 ทิ้งท้ายหวาน พนักงานบริการดีมาก จะมาอีกแน่ๆ"</p>
+              <div class="review-author">
+                <img src="assets/images/reviews/review-1.jpg" alt="คุณสมชาย เอนกประเสริฐ" class="review-avatar" loading="lazy">
+                <div>
+                  <p class="review-name">คุณสมชาย เอนกประเสริฐ</p>
+                  <p class="review-location">กรุงเทพมหานคร • 2 สัปดาห์ที่แล้ว</p>
+                </div>
+              </div>
+            </article>
+            
+            <article class="review-card swiper-slide reveal">
+              <div class="review-stars" aria-label="5 ดาวจาก 5">
+                <i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i>
+              </div>
+              <p class="review-text">"มาคู่รักวันครบรอบ มุมถ่ายรูปสวยมาก เบเกอรี่นุ่มฟู อบใหม่ตลอดวัน ชีสเค้กเบอร์รี่ป่าอร่อยจนแก้มล้ม ราคาคุ้มค่ากับคุณภาพและบรรยากาศเลยครับ"</p>
+              <div class="review-author">
+                <img src="assets/images/reviews/review-2.jpg" alt="คุณณัฐธิดา สุขใจ" class="review-avatar" loading="lazy">
+                <div>
+                  <p class="review-name">คุณณัฐธิดา สุขใจ</p>
+                  <p class="review-location">เชียงใหม่ • 1 เดือนที่แล้ว</p>
+                </div>
+              </div>
+            </article>
+            
+            <article class="review-card swiper-slide reveal">
+              <div class="review-stars" aria-label="4.5 ดาวจาก 5">
+                <i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star-half" aria-hidden="true"></i>
+              </div>
+              <p class="review-text">"ที่จอดรถสะดวก วิธีเดินทางง่าย ไม่ต้องขึ้นเขาลุยเลยครับ กาแฟเย็นสำเร็จรูปอร่อย ไม่หวานเกินไป วับนิคมาก สถานที่เหมาะสำหรับทำงานหรืออ่านหนังสือต่อเนื่องหลายชั่วโมง"</p>
+              <div class="review-author">
+                <img src="assets/images/reviews/review-3.jpg" alt="คุณวิชัย ใจดี" class="review-avatar" loading="lazy">
+                <div>
+                  <p class="review-name">คุณวิชัย ใจดี</p>
+                  <p class="review-location">นนทบุรี • 3 สัปดาห์ที่แล้ว</p>
+                </div>
+              </div>
+            </article>
+            
+            <article class="review-card swiper-slide reveal">
+              <div class="review-stars" aria-label="5 ดาวจาก 5">
+                <i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i>
+              </div>
+              <p class="review-text">"Workshop ทำน้ำมันหอมระเหยจากสมุนไพรป่า สนุกมาก เรียนรู้ได้เยอะ เจ้าของร้านใส่ใจรายละเอียดทุกอย่าง ตั้งแต่แก้วเซรามิกส์ จานไม้ จนถึงเพลลิสต์เพลง ทุกอย่างเข้ากับธีมป่าสนิท"</p>
+              <div class="review-author">
+                <img src="assets/images/reviews/review-4.jpg" alt="คุณอรุณี รักธรรมชาติ" class="review-avatar" loading="lazy">
+                <div>
+                  <p class="review-name">คุณอรุณี รักธรรมชาติ</p>
+                  <p class="review-location">พระนครศรีอยุธยา • 1 สัปดาห์ที่แล้ว</p>
+                </div>
+              </div>
+            </article>
+            
+            <article class="review-card swiper-slide reveal">
+              <div class="review-stars" aria-label="5 ดาวจาก 5">
+                <i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i>
+              </div>
+              <p class="review-text">"มาเป็นครอบครัว ลูกเล็กๆ เล่นในสวนได้ปลอดภัย มีเมนูเด็กๆ ด้วย ห้องน้ำสะอาด มีโต๊ะเปลี่ยนผ้าอ้อม ขอบคุณที่คิดถึงรายละเอียดครับ משפחה"</p>
+              <div class="review-author">
+                <img src="assets/images/reviews/review-5.jpg" alt="คุณธนากร ใจกว้าง" class="review-avatar" loading="lazy">
+                <div>
+                  <p class="review-name">คุณธนากร ใจกว้าง</p>
+                  <p class="review-location">ปทุมธานี • 4 วันที่แล้ว</p>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="swiper-pagination" aria-label="การนำทางรีวิว"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Atmosphere / Gallery -->
+    <section class="section atmosphere" aria-labelledby="atmosphere-title" data-floating-leaves="6">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">บรรยากาศร้าน</span>
+          <h2 id="atmosphere-title" class="section-title">ทุกมุมมองเล่าสู่กันได้</h2>
+          <p class="section-desc">พื้นที่ออกแบบด้วยแนวคิด Japanese Minimal & Scandinavian วัสดุธรรมชาติ แสงธรรมชาติ ลมโชย</p>
+        </header>
+        
+        <div class="atmosphere-grid" role="list">
+          <figure class="atmosphere-item large reveal" role="listitem">
+            <img src="assets/images/gallery/atmosphere-1.jpg" alt="โซนนั่งหลัก หน้าต่างกว้างขนาดใหญ่วิวสู่ป่า" loading="lazy">
+            <figcaption class="atmosphere-caption">
+              <h4>โซนนั่งหลัก</h4>
+              <p>หน้าต่างจากเพดานถึงพื้น วิวสู่ป่าสงบ</p>
+            </figcaption>
+          </figure>
+          <figure class="atmosphere-item reveal" role="listitem">
+            <img src="assets/images/gallery/atmosphere-2.jpg" alt="บาร์กาแฟ ไม้สักเก่า แสงอำนויות" loading="lazy">
+            <figcaption class="atmosphere-caption">
+              <h4>บาร์กาแฟ</h4>
+              <p>ไม้สักเก่า แสงอำนויות มือบาริสต้าฝีมือดี</p>
+            </figcaption>
+          </figure>
+          <figure class="atmosphere-item reveal" role="listitem">
+            <img src="assets/images/gallery/atmosphere-3.jpg" alt="มุมอ่านหนังสือ เตาผิง หนังสือเก่า" loading="lazy">
+            <figcaption class="atmosphere-caption">
+              <h4>มุมอ่านหนังสือ</h4>
+              <p>เตาผิง หนังสือเก่า เก้าอี้สั่นนุ่ม</p>
+            </figcaption>
+          </figure>
+          <figure class="atmosphere-item reveal" role="listitem">
+            <img src="assets/images/gallery/atmosphere-4.jpg" alt="ระเบียงกลางแจ้ง วิวภูเขา หมอกเช้า" loading="lazy">
+            <figcaption class="atmosphere-caption">
+              <h4>ระเบียงกลางแจ้ง</h4>
+              <p>วิวภูเขา หมอกเช้า ลมเย็นโชย</p>
+            </figcaption>
+          </figure>
+          <figure class="atmosphere-item tall reveal" role="listitem">
+            <img src="assets/images/gallery/atmosphere-5.jpg" alt="ห้องส่วนตัว วิวสวน บานเลื่อนไม้" loading="lazy">
+            <figcaption class="atmosphere-caption">
+              <h4>ห้องส่วนตัว</h4>
+              <p>บานเลื่อนไม้ วิวสวน สำหรับงานเงียบ</p>
+            </figcaption>
+          </figure>
+          <figure class="atmosphere-item wide reveal" role="listitem">
+            <img src="assets/images/gallery/atmosphere-6.jpg" alt="โซน Workshop โต๊ะไม้ยาว อุปกรณ์ครบ" loading="lazy">
+            <figcaption class="atmosphere-caption">
+              <h4>โซน Workshop</h4>
+              <p>โต๊ะไม้ยาว อุปกรณ์ครบ จัดกิจกรรมได้</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- News Preview -->
+    <section class="section news-preview" aria-labelledby="news-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">ข่าวสารล่าสุด</span>
+          <h2 id="news-title" class="section-title">อัปเดตเรื่องราวจากป่า</h2>
+          <p class="section-desc">กิจกรรม Workshop เมนูใหม่ โปรโมชั่น และเรื่องราวน่ารู้จาก Forest Haven</p>
+        </header>
+        
+        <div class="news-grid" role="list">
+          <article class="news-card reveal" role="listitem">
+            <div class="news-media img-reveal"><img src="assets/images/news/news-1.jpg" alt="Workshop ทำน้ำมันหอมระเหยสมุนไพรป่า" loading="lazy"></div>
+            <div class="news-content">
+              <div class="news-meta">
+                <span><i data-lucide="calendar" aria-hidden="true"></i> 10 ม.ค. 2568</span>
+                <span><i data-lucide="tag" aria-hidden="true"></i> Workshop</span>
+              </div>
+              <h3 class="news-title">Workshop: ทำน้ำมันหอมระเหยจากสมุนไพรป่า</h3>
+              <p class="news-excerpt">เรียนรู้กระบวนการกลั่นน้ำมันหอมระเหยจากสมุนไพรท้องถิ่น พร้อมพาน้ำมันของตัวเองกลับบ้าน จำนวนจำกัด 12 ท่าน</p>
+              <a href="news.html#workshop-1" class="news-link">อ่านเพิ่มเติม <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+          
+          <article class="news-card reveal" role="listitem">
+            <div class="news-media img-reveal"><img src="assets/images/news/news-2.jpg" alt="เมนูใหม่ Seasonal: Cold Brew Cascade" loading="lazy"></div>
+            <div class="news-content">
+              <div class="news-meta">
+                <span><i data-lucide="calendar" aria-hidden="true"></i> 5 ม.ค. 2568</span>
+                <span><i data-lucide="tag" aria-hidden="true"></i> เมนูใหม่</span>
+              </div>
+              <h3 class="news-title">เปิดตัวเมนูฤดูกาล: Cold Brew Cascade</h3>
+              <p class="news-excerpt">คอลด์บรูเมล็ดใหม่จากฟาร์มในภูเขา หมักนาน 18 ชม. รสชัด กรดต่ำ เสิร์ฟเฉพาะฤดูร้อนนี้เท่านั้น</p>
+              <a href="news.html#menu-new-1" class="news-link">อ่านเพิ่มเติม <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+          
+          <article class="news-card reveal" role="listitem">
+            <div class="news-media img-reveal"><img src="assets/images/news/news-3.jpg" alt="โปรโมชั่น Morning Glory: กาแฟราคาพิเศษก่อน 10 โมง" loading="lazy"></div>
+            <div class="news-content">
+              <div class="news-meta">
+                <span><i data-lucide="calendar" aria-hidden="true"></i> 1 ม.ค. 2568</span>
+                <span><i data-lucide="tag" aria-hidden="true"></i> โปรโมชั่น</span>
+              </div>
+              <h3 class="news-title">Morning Glory: กาแฟราคาพิเศษก่อน 10.00 น.</h3>
+              <p class="news-excerpt">มาตรวจสายดูแสงแดดขึ้น สั่งกาแฟเมนู Signature ได้ลด 20% ทุกวันจันทร์-ศุกร์</p>
+              <a href="news.html#promo-1" class="news-link">อ่านเพิ่มเติม <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+        </div>
+        
+        <div class="text-center reveal" style="margin-top: var(--space-10);">
+          <a href="news.html" class="btn btn-secondary btn-lg magnetic"><span>ดูข่าวสารทั้งหมด</span><i data-lucide="newspaper" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram Section -->
+    <section class="section instagram" aria-labelledby="instagram-title">
+      <div class="container">
+        <header class="instagram-header reveal">
+          <div>
+            <span class="section-tag">Instagram</span>
+            <h2 id="instagram-title" class="section-title" style="margin-top: var(--space-2);">#ForestHavenMoments</h2>
+          </div>
+          <a href="https://instagram.com/foresthaven" target="_blank" rel="noopener noreferrer" class="btn btn-ghost magnetic" aria-label="ติดตามเราที่ Instagram"><i data-lucide="instagram" aria-hidden="true"></i> ติดตามเรา</a>
+        </header>
+        
+        <div class="instagram-feed" role="list">
+          <figure class="instagram-item reveal" role="listitem">
+            <img src="assets/images/instagram/insta-1.jpg" alt="ลูกค้านั่งชิลล์วิวป่า" loading="lazy">
+            <div class="instagram-overlay">
+              <a href="https://instagram.com/p/xxx" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm"><i data-lucide="external-link" aria-hidden="true"></i> ดูโพสต์</a>
+            </div>
+          </figure>
+          <figure class="instagram-item reveal" role="listitem">
+            <img src="assets/images/instagram/insta-2.jpg" alt="ลาเต้อาร์ต ใบเฟิร์น" loading="lazy">
+            <div class="instagram-overlay">
+              <a href="https://instagram.com/p/xxx" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm"><i data-lucide="external-link" aria-hidden="true"></i> ดูโพสต์</a>
+            </div>
+          </figure>
+          <figure class="instagram-item reveal" role="listitem">
+            <img src="assets/images/instagram/insta-3.jpg" alt="ขนมปังม้วนกระวานเพิ่งออกเตา" loading="lazy">
+            <div class="instagram-overlay">
+              <a href="https://instagram.com/p/xxx" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm"><i data-lucide="external-link" aria-hidden="true"></i> ดูโพสต์</a>
+            </div>
+          </figure>
+          <figure class="instagram-item reveal" role="listitem">
+            <img src="assets/images/instagram/insta-4.jpg" alt="หมอกเช้าบนระเบียง" loading="lazy">
+            <div class="instagram-overlay">
+              <a href="https://instagram.com/p/xxx" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm"><i data-lucide="external-link" aria-hidden="true"></i> ดูโพสต์</a>
+            </div>
+          </figure>
+          <figure class="instagram-item reveal" role="listitem">
+            <img src="assets/images/instagram/insta-5.jpg" alt="Workshop ทำเครื่องปั้นดินเผา" loading="lazy">
+            <div class="instagram-overlay">
+              <a href="https://instagram.com/p/xxx" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm"><i data-lucide="external-link" aria-hidden="true"></i> ดูโพสต์</a>
+            </div>
+          </figure>
+          <figure class="instagram-item reveal" role="listitem">
+            <img src="assets/images/instagram/insta-6.jpg" alt="เซ็ทกาแฟเช้า ครัวซอง และผลไม้" loading="lazy">
+            <div class="instagram-overlay">
+              <a href="https://instagram.com/p/xxx" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm"><i data-lucide="external-link" aria-hidden="true"></i> ดูโพสต์</a>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section map-section" aria-labelledby="map-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-tag">ตำแหน่งที่ตั้ง</span>
+          <h2 id="map-title" class="section-title">มาพักผ่อนที่นี่</h2>
+          <p class="section-desc">Forest Haven Cafe, 123 ถนนสุขุมวิท ซอย 45, แขวงคลองเตยเหนือ เขตวัฒนา กรุงเทพมหานคร 10110</p>
+        </header>
+        
+        <div class="map-wrapper reveal">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3875.832!2d100.560!3d13.730!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDQzJzQ4LjAiTiAxMDBcwzMzJzM2LjAiRQ!5e0!3m2!1sth!2sth!4v1700000000000!5m2!1sth!2sth" 
+            width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="ตำแหน่ง Forest Haven Cafe บน Google Maps" aria-label="แผนที่แสดงตำแหน่ง Forest Haven Cafe">
+          </iframe>
+        </div>
+        
+        <div class="flex gap-4 flex-wrap justify-center reveal" style="margin-top: var(--space-6);">
+          <a href="https://maps.google.com/?q=Forest+Haven+Cafe" target="_blank" rel="noopener noreferrer" class="btn btn-primary magnetic"><i data-lucide="navigation" aria-hidden="true"></i> เปิดใน Google Maps</a>
+          <a href="contact.html" class="btn btn-secondary magnetic"><i data-lucide="mail" aria-hidden="true"></i> ติดต่อเรา</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand reveal">
+          <a href="index.html" class="footer-logo" aria-label="Forest Haven Cafe - หน้าแรก">
+            <span class="logo-mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M20 10 L20 22 M12 28 L20 35 L28 28" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="13" cy="14" r="2" fill="currentColor"/>
+                <circle cx="27" cy="14" r="2" fill="currentColor"/>
+              </svg>
+            </span>
+            <span class="logo-text">Forest Haven</span>
+          </a>
+          <p class="footer-desc">คาเฟ่กลางป่าท่ามกลางธรรมชาติ บรรยากาศเงียบสงบ กาแฟคุณภาพสูง เบเกอรี่สดใหม่ ทุกวัน สร้างขึ้นเพื่อให้คุณได้หลบหนีจากความวุ่นวายของเมือง</p>
+          <div class="footer-social" role="list" aria-label="โซเชียลมีเดีย">
+            <a href="https://facebook.com/foresthaven" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook"><i data-lucide="facebook" aria-hidden="true"></i></a>
+            <a href="https://instagram.com/foresthaven" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram"><i data-lucide="instagram" aria-hidden="true"></i></a>
+            <a href="https://line.me/foresthaven" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LINE"><i data-lucide="message-square" aria-hidden="true"></i></a>
+            <a href="https://youtube.com/@foresthaven" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="YouTube"><i data-lucide="youtube" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        
+        <nav class="footer-nav reveal" aria-label="เมนูดูแล้ว">
+          <h3 class="footer-title">เมนูดูแล้ว</h3>
+          <ul class="footer-links">
+            <li><a href="menu.html#coffee"><i data-lucide="chevron-right" aria-hidden="true"></i> กาแฟ</a></li>
+            <li><a href="menu.html#bakery"><i data-lucide="chevron-right" aria-hidden="true"></i> เบเกอรี่</a></li>
+            <li><a href="menu.html#dessert"><i data-lucide="chevron-right" aria-hidden="true"></i> ของหวาน</a></li>
+            <li><a href="menu.html#drink"><i data-lucide="chevron-right" aria-hidden="true"></i> เครื่องดื่มอื่นๆ</a></li>
+            <li><a href="menu.html#seasonal"><i data-lucide="chevron-right" aria-hidden="true"></i> เมนูฤดูกาล</a></li>
+          </ul>
+        </nav>
+        
+        <nav class="footer-nav reveal" aria-label="ข้อมูลร้าน">
+          <h3 class="footer-title">ข้อมูลร้าน</h3>
+          <ul class="footer-links">
+            <li><a href="about.html"><i data-lucide="chevron-right" aria-hidden="true"></i> เรื่องราวของเรา</a></li>
+            <li><a href="about.html#team"><i data-lucide="chevron-right" aria-hidden="true"></i> ทีมบาริสต้า</a></li>
+            <li><a href="about.html#sustainability"><i data-lucide="chevron-right" aria-hidden="true"></i> ความยั่งยืน</a></li>
+            <li><a href="news.html"><i data-lucide="chevron-right" aria-hidden="true"></i> ข่าวสารและกิจกรรม</a></li>
+            <li><a href="contact.html#careers"><i data-lucide="chevron-right" aria-hidden="true"></i> สมัครงาน</a></li>
+          </ul>
+        </nav>
+        
+        <nav class="footer-nav reveal" aria-label="ช่วยเหลือ">
+          <h3 class="footer-title">ช่วยเหลือ</h3>
+          <ul class="footer-links">
+            <li><a href="contact.html#faq"><i data-lucide="chevron-right" aria-hidden="true"></i> คำถามที่พบบ่อย</a></li>
+            <li><a href="contact.html#reserve"><i data-lucide="chevron-right" aria-hidden="true"></i> จองโต๊ะ</a></li>
+            <li><a href="contact.html#private"><i data-lucide="chevron-right" aria-hidden="true"></i> จองห้องส่วนตัว</a></li>
+            <li><a href="contact.html#workshop"><i data-lucide="chevron-right" aria-hidden="true"></i> สมัคร Workshop</a></li>
+            <li><a href="contact.html"><i data-lucide="chevron-right" aria-hidden="true"></i> ติดต่อเรา</a></li>
+          </ul>
+        </nav>
+        
+        <div class="footer-newsletter reveal" aria-label="สมัครรับข่าวสาร">
+          <h3 class="footer-title">สมัครรับข่าวสาร</h3>
+          <p style="font-size: var(--fs-clamp-sm); color: rgba(253,248,240,0.7); margin-bottom: var(--space-4);">รับข่าวเมนูใหม่ โปรโมชั่น และกิจกรรม Workshop ก่อนใคร</p>
+          <form class="newsletter-form" action="https://formspree.io/f/your-id" method="POST" novalidate>
+            <div class="newsletter-input-group">
+              <input type="email" name="email" class="newsletter-input" placeholder="อีเมลของคุณ" required aria-label="อีเมล">
+              <button type="submit" class="btn btn-gold newsletter-btn magnetic"><i data-lucide="send" aria-hidden="true"></i></button>
+            </div>
+            <p class="newsletter-note">ยินยอมให้เก็บข้อมูลตาม <a href="privacy.html" style="color: var(--color-accent-gold); text-decoration: underline;">นโยบายความเป็นส่วนตัว</a></p>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom reveal">
+        <p class="footer-copyright">&copy; 2025 Forest Haven Cafe. สงวนลิขสิทธิ์ทั้งหมด</p>
+        <nav class="footer-legal" aria-label="นโยบายทางกฎหมาย">
+          <a href="privacy.html">นโยบายความเป็นส่วนตัว</a>
+          <a href="terms.html">เงื่อนไขการใช้งาน</a>
+          <a href="cookies.html">นโยบายคุกกี้</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Live Chat Toggle (Mock) -->
+  <button class="live-chat-toggle btn btn-gold btn-icon magnetic" aria-label="แชทกับเรา" aria-expanded="false" title="แชทกับทีมงาน">
+    <i data-lucide="message-circle" aria-hidden="true"></i>
+  </button>
+  <div class="live-chat-window" role="dialog" aria-label="แชทสด" aria-hidden="true">
+    <div class="live-chat-header">
+      <div class="flex items-center gap-3">
+        <div class="chat-avatar"><i data-lucide="bot" aria-hidden="true"></i></div>
+        <div>
+          <p style="font-weight: 600; color: var(--color-text);">Forest Haven Support</p>
+          <p style="font-size: var(--fs-clamp-xs); color: var(--color-text-muted);">ตอบกลับภายในไม่กี่นาที</p>
+        </div>
+      </div>
+      <button class="live-chat-close btn btn-ghost btn-icon" aria-label="ปิดแชท"><i data-lucide="x" aria-hidden="true"></i></button>
+    </div>
+    <div class="live-chat-messages" role="log" aria-live="polite">
+      <div class="chat-message bot">
+        <div class="chat-avatar"><i data-lucide="bot" aria-hidden="true"></i></div>
+        <div class="chat-bubble">สวัสดีครับ! มีอะไรให้ช่วยไหมครับ? ☕️🌿</div>
+      </div>
+    </div>
+    <div class="live-chat-input-area">
+      <input type="text" class="live-chat-input" placeholder="พิมพ์ข้อความ..." aria-label="พิมพ์ข้อความ">
+      <button class="btn btn-primary btn-icon magnetic" aria-label="ส่งข้อความ"><i data-lucide="send" aria-hidden="true"></i></button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <!-- Lenis -->
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <!-- GSAP -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js"></script>
+  <!-- Swiper -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- Project JS -->
+  <script src="js/main.js"></script>
+  <script src="js/animation.js"></script>
+  <script src="js/scroll.js"></script>
+  
+  <!-- Initialize Lucide Icons -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (typeof lucide !== 'undefined') lucide.createIcons();
+    });
+  </script>
+  
+  <!-- Inline Swiper Init for Home -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (typeof Swiper !== 'undefined') {
+        // Reviews Swiper
+        const reviewsSwiper = document.querySelector('.reviews-swiper');
+        if (reviewsSwiper) {
+          new Swiper(reviewsSwiper, {
+            slidesPerView: 1,
+            spaceBetween: 24,
+            loop: true,
+            autoplay: { delay: 5000, disableOnInteraction: false },
+            pagination: { el: '.swiper-pagination', clickable: true },
+            breakpoints: { 768: { slidesPerView: 2 }, 1024: { slidesPerView: 3 } }
+          });
+        }
+      }
+      
+      // Tab filtering for featured menu
+      const tabs = document.querySelectorAll('.menu-tabs .tab-btn');
+      const cards = document.querySelectorAll('.menu-grid .menu-card');
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          tabs.forEach(t => t.classList.remove('active'));
+          tab.classList.add('active');
+          const filter = tab.dataset.tab;
+          cards.forEach((card, i) => {
+            const match = filter === 'all' || card.dataset.category === filter;
+            card.style.display = match ? '' : 'none';
+            if (match) {
+              card.style.order = i;
+              // Re-trigger animation
+              card.classList.remove('visible');
+              requestAnimationFrame(() => card.classList.add('visible'));
+            }
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

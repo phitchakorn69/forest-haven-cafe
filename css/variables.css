@@ -1,0 +1,163 @@
+/* css/variables.css */
+:root {
+  /* ===== Color Palette — Forest Haven ===== */
+  --color-forest: #1b3a2f;
+  --color-forest-light: #2d5a4a;
+  --color-forest-lighter: #3d7a5a;
+  --color-deep-green: #0f261e;
+  --color-warm-brown: #6b4c3b;
+  --color-warm-brown-light: #8b6d5a;
+  --color-warm-brown-lighter: #a68a7a;
+  --color-cream: #fdf8f0;
+  --color-cream-dark: #f5ebe0;
+  --color-cream-darker: #ede1d0;
+  --color-fog-white: #faf9f6;
+  --color-stone-gray: #9ca3a0;
+  --color-stone-dark: #6b7270;
+  --color-stone-darker: #4a504e;
+  --color-accent-gold: #c9a86c;
+  --color-accent-gold-light: #e8d5b7;
+  --color-accent-gold-dark: #a68a54;
+
+  /* Semantic Colors */
+  --color-bg: var(--color-cream);
+  --color-bg-alt: var(--color-fog-white);
+  --color-surface: #ffffff;
+  --color-surface-glass: rgba(255, 255, 255, 0.72);
+  --color-surface-glass-strong: rgba(255, 255, 255, 0.88);
+  --color-text: var(--color-deep-green);
+  --color-text-muted: var(--color-stone-dark);
+  --color-text-light: var(--color-cream);
+  --color-primary: var(--color-forest);
+  --color-primary-hover: var(--color-forest-light);
+  --color-accent: var(--color-accent-gold);
+  --color-accent-hover: var(--color-accent-gold-dark);
+  --color-border: rgba(156, 163, 160, 0.28);
+  --color-border-focus: var(--color-accent-gold);
+  --color-shadow: rgba(15, 38, 30, 0.06);
+  --color-shadow-medium: rgba(15, 38, 30, 0.1);
+  --color-shadow-strong: rgba(15, 38, 30, 0.16);
+  --color-overlay: rgba(15, 38, 30, 0.45);
+
+  /* ===== Typography ===== */
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Prompt', sans-serif;
+  --font-ui: 'Inter', sans-serif;
+
+  --fs-clamp-xs: clamp(0.7rem, 0.65rem + 0.25vw, 0.8rem);
+  --fs-clamp-sm: clamp(0.8rem, 0.75rem + 0.25vw, 0.9rem);
+  --fs-clamp-base: clamp(0.95rem, 0.9rem + 0.25vw, 1.05rem);
+  --fs-clamp-lg: clamp(1.1rem, 1rem + 0.5vw, 1.3rem);
+  --fs-clamp-xl: clamp(1.4rem, 1.2rem + 1vw, 2rem);
+  --fs-clamp-2xl: clamp(2rem, 1.6rem + 2vw, 3.5rem);
+  --fs-clamp-3xl: clamp(2.8rem, 2rem + 4vw, 5.5rem);
+  --fs-clamp-4xl: clamp(3.5rem, 2.5rem + 5vw, 7rem);
+
+  --lh-tight: 1.1;
+  --lh-snug: 1.35;
+  --lh-normal: 1.6;
+  --lh-relaxed: 1.8;
+
+  --letter-tight: -0.02em;
+  --letter-normal: 0;
+  --letter-wide: 0.04em;
+  --letter-wider: 0.12em;
+
+  /* ===== Spacing Scale ===== */
+  --space-0: 0;
+  --space-1: clamp(0.25rem, 0.2rem + 0.25vw, 0.35rem);
+  --space-2: clamp(0.5rem, 0.45rem + 0.25vw, 0.65rem);
+  --space-3: clamp(0.75rem, 0.7rem + 0.25vw, 0.9rem);
+  --space-4: clamp(1rem, 0.9rem + 0.5vw, 1.25rem);
+  --space-5: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);
+  --space-6: clamp(1.5rem, 1.3rem + 1vw, 2rem);
+  --space-8: clamp(2rem, 1.7rem + 1.5vw, 3rem);
+  --space-10: clamp(2.5rem, 2rem + 2.5vw, 4rem);
+  --space-12: clamp(3rem, 2.5rem + 2.5vw, 5rem);
+  --space-16: clamp(4rem, 3rem + 5vw, 7rem);
+  --space-20: clamp(5rem, 4rem + 5vw, 9rem);
+
+  /* ===== Border Radius ===== */
+  --radius-none: 0;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+  --radius-full: 9999px;
+  --radius-organic: 24px 24px 24px 24px / 20px 20px 28px 28px;
+
+  /* ===== Shadows ===== */
+  --shadow-xs: 0 1px 2px var(--color-shadow);
+  --shadow-sm: 0 2px 8px var(--color-shadow);
+  --shadow-md: 0 8px 24px var(--color-shadow-medium);
+  --shadow-lg: 0 16px 48px var(--color-shadow-strong);
+  --shadow-glow: 0 0 40px rgba(201, 168, 108, 0.25);
+  --shadow-inner: inset 0 2px 4px var(--color-shadow);
+
+  /* ===== Transitions ===== */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-circ: cubic-bezier(0.05, 0.7, 0.1, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --duration-fast: 150ms;
+  --duration-base: 300ms;
+  --duration-slow: 500ms;
+  --duration-slower: 800ms;
+
+  /* ===== Z-Index ===== */
+  --z-below: -1;
+  --z-base: 1;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-fixed: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-cursor: 9999;
+
+  /* ===== Container ===== */
+  --container-max: 1320px;
+  --container-pad: clamp(1.5rem, 2vw + 1rem, 3rem);
+
+  /* ===== Glassmorphism ===== */
+  --glass-bg: rgba(255, 255, 255, 0.65);
+  --glass-border: rgba(255, 255, 255, 0.35);
+  --glass-shadow: 0 8px 32px rgba(15, 38, 30, 0.08);
+  --glass-blur: saturate(180%) blur(20px);
+
+  /* ===== Focus Ring ===== */
+  --focus-ring: 0 0 0 3px rgba(201, 168, 108, 0.45);
+}
+
+/* Dark mode (optional, auto) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: var(--color-deep-green);
+    --color-bg-alt: var(--color-forest);
+    --color-surface: #163026;
+    --color-surface-glass: rgba(22, 48, 38, 0.72);
+    --color-text: var(--color-cream);
+    --color-text-muted: var(--color-stone-gray);
+    --color-border: rgba(156, 163, 160, 0.18);
+    --color-shadow: rgba(0, 0, 0, 0.25);
+    --color-shadow-medium: rgba(0, 0, 0, 0.35);
+    --color-shadow-strong: rgba(0, 0, 0, 0.45);
+    --glass-bg: rgba(22, 48, 38, 0.65);
+    --glass-border: rgba(255, 255, 255, 0.12);
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0.01ms;
+    --duration-base: 0.01ms;
+    --duration-slow: 0.01ms;
+    --duration-slower: 0.01ms;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

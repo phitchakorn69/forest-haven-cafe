@@ -1,0 +1,77 @@
+/* css/animation.css */
+/* ===== Floating Elements ===== */
+.float-element { position: absolute; pointer-events: none; will-change: transform; }
+.float-leaf { animation: floatLeafVar 20s ease-in-out infinite; }
+.float-fog { animation: fogDrift 40s linear infinite; }
+.float-particle { animation: particleFloat 15s ease-in-out infinite; }
+
+@keyframes floatLeafVar {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  20% { transform: translate(30px, -40px) rotate(12deg); }
+  40% { transform: translate(-20px, -20px) rotate(-8deg); }
+  60% { transform: translate(40px, 10px) rotate(5deg); }
+  80% { transform: translate(-10px, 30px) rotate(-10deg); }
+}
+@keyframes fogDrift { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+@keyframes particleFloat {
+  0%, 100% { transform: translateY(0) scale(1); opacity: 0.4; }
+  50% { transform: translateY(-60px) scale(1.2); opacity: 0.8; }
+}
+
+/* ===== Parallax Layers ===== */
+.parallax-layer { position: absolute; inset: 0; pointer-events: none; will-change: transform; }
+.parallax-layer img { width: 100%; height: 100%; object-fit: cover; }
+
+/* ===== Text Reveal (SplitText) ===== */
+.text-reveal { overflow: hidden; display: inline-block; }
+.text-reveal .line { overflow: hidden; display: block; }
+.text-reveal .word { display: inline-block; transform: translateY(100%); opacity: 0; }
+.text-reveal .char { display: inline-block; transform: translateY(100%); opacity: 0; }
+
+/* ===== Image Reveal ===== */
+.img-reveal { position: relative; overflow: hidden; border-radius: inherit; }
+.img-reveal::after { content: ''; position: absolute; inset: 0; background: var(--color-primary); transform: translateY(100%); z-index: 1; border-radius: inherit; }
+.img-reveal img { display: block; transform: scale(1.1); transition: transform 1.6s var(--ease-out-expo); }
+.img-reveal.revealed::after { transform: translateY(-100%); transition: transform 1.2s var(--ease-out-expo); }
+.img-reveal.revealed img { transform: scale(1); }
+
+/* ===== Counter Animation ===== */
+.counter { font-family: var(--font-display); font-size: var(--fs-clamp-3xl); font-weight: 500; color: var(--color-text); }
+
+/* ===== Magnetic Button ===== */
+.magnetic { position: relative; }
+.magnetic::before { content: ''; position: absolute; inset: -20px; border-radius: inherit; }
+
+/* ===== Marquee ===== */
+.marquee { display: flex; overflow: hidden; white-space: nowrap; }
+.marquee-content { display: flex; animation: marqueeScroll 30s linear infinite; }
+.marquee:hover .marquee-content { animation-play-state: paused; }
+@keyframes marqueeScroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+.marquee-reverse .marquee-content { animation-direction: reverse; }
+
+/* ===== Accordion (FAQ) ===== */
+.accordion-item { border-bottom: 1px solid var(--color-border); }
+.accordion-trigger { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: var(--space-5) 0; font-family: var(--font-display); font-size: var(--fs-clamp-lg); color: var(--color-text); background: none; border: none; text-align: left; cursor: pointer; transition: color var(--duration-base); }
+.accordion-trigger:hover { color: var(--color-primary); }
+.accordion-trigger svg { width: 24px; height: 24px; color: var(--color-primary); flex-shrink: 0; margin-left: var(--space-4); transition: transform var(--duration-base) var(--ease-out-expo); }
+.accordion-trigger[aria-expanded="true"] svg { transform: rotate(180deg); }
+.accordion-content { overflow: hidden; max-height: 0; transition: max-height var(--duration-slow) var(--ease-out-expo); }
+.accordion-content-inner { padding-bottom: var(--space-5); color: var(--color-text-muted); line-height: var(--lh-relaxed); }
+
+/* ===== Swiper Custom ===== */
+.swiper { overflow: visible; }
+.swiper-slide { height: auto; }
+.swiper-pagination { position: relative; margin-top: var(--space-8); }
+.swiper-pagination-bullet { width: 10px; height: 10px; background: var(--color-border); opacity: 1; margin: 0 var(--space-2) !important; transition: all var(--duration-base); }
+.swiper-pagination-bullet-active { background: var(--color-primary); width: 28px; border-radius: var(--radius-full); }
+.swiper-button-next, .swiper-button-prev { color: var(--color-text); width: 56px; height: 56px; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-full); box-shadow: var(--shadow-md); top: 50%; transform: translateY(-50%); transition: all var(--duration-base); }
+.swiper-button-next:after, .swiper-button-prev:after { font-size: 20px; font-weight: 600; }
+.swiper-button-next:hover, .swiper-button-prev:hover { background: var(--color-primary); color: var(--color-cream); border-color: var(--color-primary); }
+.swiper-button-next { right: -28px; }
+.swiper-button-prev { left: -28px; }
+@media (max-width: 1024px) { .swiper-button-next { right: 0; } .swiper-button-prev { left: 0; } }
+@media (max-width: 768px) { .swiper-button-next, .swiper-button-prev { display: none; } }
+
+/* ===== Focus Visible Polyfill ===== */
+:focus:not(:focus-visible) { outline: none; }
+:focus-visible { outline: none; box-shadow: var(--focus-ring); border-radius: var(--radius-md); }

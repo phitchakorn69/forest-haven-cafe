@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ข่าวสาร Forest Haven Cafe — โปรโมชั่น กิจกรรม Workshop บทความกาแฟ เมนูใหม่ อ่านต่อได้">
+  <title>ข่าวสาร • Forest Haven Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animation.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="loading-screen" aria-hidden="true"><div class="loader"><div class="loader-ring"></div><span class="loader-text">Forest Haven</span></div></div>
+  <div class="custom-cursor" aria-hidden="true"><div class="cursor-dot"></div><div class="cursor-ring"></div></div>
+
+  <header class="header" data-header>
+    <nav class="nav container" aria-label="นำทางหลัก">
+      <a href="index.html" class="nav-logo" aria-label="Forest Haven Cafe - หน้าแรก"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M24 4c-3.3 0-6.3 1.3-8.5 3.5l-1.8 1.8C11.3 11.3 8 14.3 6.5 18c-.8 1.9-.5 4.1.7 5.8l2.1 3c1.2 1.7 3.3 2.5 5.2 2.1 1.9-.4 3.6-1.5 4.8-3l1.8-1.8c2.2-2.2 5.9-2.2 8.1 0l1.8 1.8c1.2 1.5 2.9 2.6 4.8 3 1.9-.4 4-.4 5.2-2.1l2.1-3c1.2-1.7 1.5-3.9.7-5.8C39.7 14.3 36.4 11.3 34.2 9.3l-1.8-1.8C32.3 5.3 29.3 4 26 4h-2zm0 2c1.6 0 3.1.6 4.2 1.7l1.5 1.5c1.1 1.1 1.8 2.6 2.1 4.2.2.8 0 1.7-.5 2.4l-1.2 1.7c-.5.7-1.4 1.1-2.3 1.1h-.1c-.9 0-1.8-.4-2.3-1.1l-1.2-1.7c-.5-.7-.7-1.6-.5-2.4.3-1.6 1-3.1 2.1-4.2l1.5-1.5C20.9 6.6 22.4 6 24 6zm0 10c-2.2 0-4 1.8-4 4s1.8 4 4 4 4-1.8 4-4-1.8-4-4-4zm0 6c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg><span class="logo-text">Forest Haven</span></a>
+      <div class="nav-links" role="menubar"><a href="index.html" class="nav-link" role="menuitem">หน้าแรก</a><a href="menu.html" class="nav-link" role="menuitem">เมนู</a><a href="about.html" class="nav-link" role="menuitem">เกี่ยวกับเรา</a><a href="news.html" class="nav-link active" role="menuitem" aria-current="page">ข่าวสาร</a><a href="contact.html" class="nav-link" role="menuitem">ติดต่อเรา</a></div>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="เปิด/ปิดเมนู"><span class="hamburger"></span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero-bg" aria-hidden="true"><img src="assets/images/news-hero.jpg" alt="" loading="eager"><div class="page-hero-overlay"></div><div class="floating-leaves" aria-hidden="true"></div><div class="moving-fog" aria-hidden="true"></div></div>
+      <div class="container page-hero-content" data-aos="fade-up"><p class="page-hero-subtitle">Latest Updates</p><h1 id="page-title" class="page-hero-title">ข่าวสาร & กิจกรรม</h1><p class="page-hero-desc">ติดตามโปรโมชั่น Workshop บทความกาแฟ และเมนูใหม่ล่าสุด</p></div>
+    </section>
+
+    <section class="featured-news section-padding" aria-labelledby="featured-title">
+      <div class="container">
+        <header class="section-header" data-aos="fade-up"><h2 id="featured-title" class="section-title">ข่าว <span class="highlight">โดดเด่น</span></h2></header>
+        <div class="swiper featured-swiper" data-aos="fade-up" data-aos-delay="100" role="region" aria-roledescription="carousel" aria-label="ข่าวโดดเด่น">
+          <div class="swiper-wrapper" id="featured-swiper-wrapper"></div>
+          <div class="swiper-pagination" aria-label="นำทางสไลด์"></div>
+          <button class="swiper-button-prev" aria-label="ก่อนหน้า"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
+          <button class="swiper-button-next" aria-label="ถัดไป"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="news-grid-section section-padding" aria-labelledby="news-grid-title">
+      <div class="container">
+        <header class="section-header" data-aos="fade-up"><h2 id="news-grid-title" class="section-title">ทั้งหมด <span class="highlight">ข่าวสาร</span></h2></header>
+        <div class="news-filter" role="group" aria-label="กรองตามหมวดหมู่" data-aos="fade-up" data-aos-delay="100">
+          <button class="filter-btn active" data-category="all" aria-pressed="true">ทั้งหมด</button>
+          <button class="filter-btn" data-category="promo" aria-pressed="false">โปรโมชั่น</button>
+          <button class="filter-btn" data-category="workshop" aria-pressed="false">Workshop</button>
+          <button class="filter-btn" data-category="article" aria-pressed="false">บทความกาแฟ</button>
+          <button class="filter-btn" data-category="event" aria-pressed="false">กิจกรรม</button>
+          <button class="filter-btn" data-category="new-menu" aria-pressed="false">เมนูใหม่</button>
+        </div>
+        <div id="news-grid" class="news-grid" role="list" aria-live="polite" data-aos="fade-up" data-aos-delay="200"></div>
+        <div class="pagination-wrapper" data-aos="fade-up" data-aos-delay="300">
+          <nav class="pagination" aria-label="การแบ่งหน้า" id="news-pagination"></nav>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-inline section-padding bg-cream-dark" aria-labelledby="nl-title">
+      <div class="container newsletter-card" data-aos="fade-up">
+        <div class="newsletter-content"><h2 id="nl-title" class="newsletter-title">อย่าพลาดข่าวดีๆ</h2><p class="newsletter-desc">สมัครรับข่าวสาร โปรโมชั่น และกิจกรรมก่อนใคร</p></div>
+        <form class="newsletter-form" action="#" method="POST" novalidate><label for="news-email" class="sr-only">อีเมล</label><input type="email" id="news-email" name="email" class="newsletter-input" placeholder="you@email.com" required autocomplete="email"><button type="submit" class="btn btn-accent">สมัครเลย</button></form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-brand" data-aos="fade-up"><a href="index.html" class="footer-logo"><svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M24 4c-3.3 0-6.3 1.3-8.5 3.5l-1.8 1.8C11.3 11.3 8 14.3 6.5 18c-.8 1.9-.5 4.1.7 5.8l2.1 3c1.2 1.7 3.3 2.5 5.2 2.1 1.9-.4 3.6-1.5 4.8-3l1.8-1.8c2.2-2.2 5.9-2.2 8.1 0l1.8 1.8c1.2 1.5 2.9 2.6 4.8 3 1.9-.4 4-.4 5.2-2.1l2.1-3c1.2-1.7 1.5-3.9.7-5.8C39.7 14.3 36.4 11.3 34.2 9.3l-1.8-1.8C32.3 5.3 29.3 4 26 4h-2zm0 2c1.6 0 3.1.6 4.2 1.7l1.5 1.5c1.1 1.1 1.8 2.6 2.1 4.2.2.8 0 1.7-.5 2.4l-1.2 1.7c-.5.7-1.4 1.1-2.3 1.1h-.1c-.9 0-1.8-.4-2.3-1.1l-1.2-1.7c-.5-.7-.7-1.6-.5-2.4.3-1.6 1-3.1 2.1-4.2l1.5-1.5C20.9 6.6 22.4 6 24 6zm0 10c-2.2 0-4 1.8-4 4s1.8 4 4 4 4-1.8 4-4-1.8-4-4-4zm0 6c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg><span>Forest Haven</span></a><p class="footer-tagline">คาเฟ่กลางป่า ให้คุณหลบหนีความวุ่นวาย</p><div class="footer-social"><a href="https://facebook.com" target="_blank" rel="noopener" class="social-link" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="https://instagram.com" target="_blank" rel="noopener" class="social-link" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1"/></svg></a><a href="https://line.me" target="_blank" rel="noopener" class="social-link" aria-label="LINE"><svg viewBox="0 0 24 24"><path d="M20 2H4a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm-5 7.5c0 1.1-.9 2-2 2h-2v2h-2v-2h-2v-2h2v-2h2v2h2v2z"/></svg></a></div></div>
+      <nav class="footer-nav" aria-label="เมนูฝั่งล่าง" data-aos="fade-up" data-aos-delay="100"><h3 class="footer-heading">เมนูหลัก</h3><ul role="list"><li><a href="index.html">หน้าแรก</a></li><li><a href="menu.html">เมนู</a></li><li><a href="about.html">เกี่ยวกับเรา</a></li><li><a href="news.html">ข่าวสาร</a></li><li><a href="contact.html">ติดต่อเรา</a></li></ul></nav>
+      <div class="footer-info" data-aos="fade-up" data-aos-delay="200"><h3 class="footer-heading">ข้อมูลร้าน</h3><address class="footer-address" style="font-style:normal"><p>📍 123 หมู่ 4 ต.ป่าสัก อ.ป่าสัก จ.ลำปาง 52120</p><p>📞 <a href="tel:054123456">054-123-456</a></p><p>✉️ <a href="mailto:hello@foresthaven.cafe">hello@foresthaven.cafe</a></p></address><p class="footer-hours"><strong>เปิดทุกวัน:</strong> 07:00 - 20:00 น.</p></div>
+      <div class="footer-newsletter" data-aos="fade-up" data-aos-delay="300"><h3 class="footer-heading">สมัครรับข่าวสาร</h3><p>รับโปรโมชั่น กิจกรรม เมนูใหม่ ก่อนใคร</p><form class="newsletter-form" action="#" method="POST" novalidate><label for="footer-email" class="sr-only">อีเมล</label><input type="email" id="footer-email" name="email" class="newsletter-input" placeholder="you@email.com" required autocomplete="email"><button type="submit" class="btn btn-accent">สมัคร</button></form></div>
+    </div>
+    <div class="footer-bottom"><div class="container footer-bottom-content"><p class="copyright">© 2025 Forest Haven Cafe. สงวนลิขสิทธิ์.</p><nav class="footer-legal" aria-label="นโยบาย"><a href="#">นโยบายความเป็นส่วนตัว</a><a href="#">เงื่อนไขการใช้งาน</a></nav></div></div>
+  </footer>
+
+  <div id="live-chat-widget" class="chat-widget hidden" role="dialog" aria-label="แชทสด" aria-hidden="true"><button class="chat-toggle" aria-expanded="false" aria-controls="chat-window" aria-label="เปิด/ปิดแชท"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="chat-badge">1</span></button><div id="chat-window" class="chat-window"><div class="chat-header"><h4>Forest Haven Cafe</h4><button class="chat-close" aria-label="ปิดแชท"><svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div class="chat-messages" role="log" aria-live="polite"><div class="msg bot">สวัสดีค่ะ มีอะไรช่วยไหม? 🌿</div></div><form class="chat-input-form"><input type="text" placeholder="พิมพ์ข้อความ..." autocomplete="off" required><button type="submit" aria-label="ส่ง"><svg viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9"/></svg></button></form></div></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animation.js" defer></script>
+  <script src="js/scroll.js" defer></script>
+  <script src="js/news.js" defer></script>
+</body>
+</html>
